@@ -1,0 +1,183 @@
+.first-skreen {
+    position: relative;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    height: 56px;
+    align-items: center;
+    margin-bottom: 77px;
+}
+
+.logo {
+    background-image: url('./Logo.png');
+    width: 68px;
+    height: 21px;
+    background-size: cover;
+}
+
+.main-box-logo {
+    background-image: url('./Icon home (3).png');
+    background-size: cover;
+}
+
+.main-box-logo1 {
+    background-image: url('./Icon home (2).png');
+    background-size: cover;
+}
+
+.main-box-logo2 {
+    background-image: url('./Icon home (1).png');
+    background-size: cover;
+}
+
+.car {
+    background-image: url('./home 1.png');
+    width: 380px;
+    height: 222px;
+}
+
+.desktop-menu {
+    display: none;
+}
+
+#burger-icons {
+    color: white;
+}
+
+.mobile-list {
+    position: absolute;
+    left: -500px;
+}
+
+.hide {
+    display: none;
+}
+
+.show-mobile {
+    left: 0;
+}
+
+h1 {
+    font-family: var(--main-font-family);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 140%;
+    margin-bottom: 16px;
+}
+
+.lightning {
+    background-image: url('./Especification\ home.png');
+    width: 107px;
+    height: 22px;
+    margin-top: 4px;
+}
+
+.main-container {
+    display: flex;
+    gap: 52px;
+    justify-content: center;
+}
+
+.main-box {
+    width: 69px;
+}
+
+.main-box-img {
+    width: 25px;
+    height: 25px;
+}
+
+.btn-start {
+    background-image: url('./Button home (1).png');
+    width: 90px;
+    height: 90px;
+    background-color: transparent;
+    border: none;
+    display: block;
+    background-position: center;
+    border-radius: 50%;
+    transition: all 0.7s;
+    margin-top: 57px;
+}
+
+.btn-start:hover {
+    box-shadow: 0px 0px 16px 0px #02DB8A;
+}
+
+.cloud1 {
+    width: 400px;
+    height: 400px;
+    top: -59px;
+    left: -141px;
+}
+
+.cloud2 {
+    width: 300px;
+    height: 300px;
+    top: 317px;
+    left: 200px;
+}
+
+@media (min-width:480px) {
+    header {
+        height: 80px;
+        margin-bottom: 72px;
+    }
+
+    .logo {
+        width: 71px;
+        height: 22px;
+    }
+
+    .desktop-menu {
+        display: block;
+    }
+
+    .desktop-list {
+        display: flex;
+        gap: 48px;
+    }
+
+    .mobile-menu {
+        display: none;
+    }
+
+    h1 {
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+
+    .lightning {
+        margin-top: 8px;
+    }
+
+    .main-container {
+        gap: 104px;
+    }
+
+    .main-box {
+        width: 89px;
+    }
+
+    .main-box-img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .cloud1 {
+        width: 500px;
+        height: 500px;
+        top: -28px;
+        left: -138px;
+    }
+
+    .cloud1 {
+        width: 400px;
+        height: 400px;
+        top: 404px;
+        left: 1031px;
+    }
+}
